@@ -1,0 +1,5 @@
+MAP state,Governance action,Posterior base weight
+clean,normal,1.0
+boundary,downweight,0.6
+noisy,quarantine,0.2
+rare,protect,1.1

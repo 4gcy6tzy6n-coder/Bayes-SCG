@@ -1,0 +1,32 @@
+# Python/runtime
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+pytest-cache-files-*/
+
+# OS/editor noise
+.DS_Store
+
+# Raw datasets and downloads
+cifar-10-batches-py/
+cifar-100-python/
+dataset/
+data/*
+!data/splits/
+!data/splits/**
+
+# Training artifacts that should not live in git
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.tar
+*.tar.gz
+*.zip
+*.mat
+
+# Runtime logs/caches
+results/logs/
+logs/
+

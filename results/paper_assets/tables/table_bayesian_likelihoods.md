@@ -1,0 +1,11 @@
+| Evidence | Level | P(level|clean) | P(level|boundary) | P(level|noisy) | P(level|rare) |
+| --- | --- | --- | --- | --- | --- |
+| conflict | low | 0.7000 | 0.1500 | 0.0500 | 0.0500 |
+| conflict | medium | 0.2500 | 0.4000 | 0.1500 | 0.2500 |
+| conflict | high | 0.0500 | 0.4500 | 0.8000 | 0.7000 |
+| loss | low | 0.7500 | 0.1000 | 0.0500 | 0.2000 |
+| loss | medium | 0.2000 | 0.4500 | 0.1500 | 0.5000 |
+| loss | high | 0.0500 | 0.4500 | 0.8000 | 0.3000 |
+| stability | low | 0.0500 | 0.2000 | 0.8000 | 0.0500 |
+| stability | medium | 0.1000 | 0.3500 | 0.1000 | 0.1500 |
+| stability | high | 0.8500 | 0.4500 | 0.1000 | 0.8000 |

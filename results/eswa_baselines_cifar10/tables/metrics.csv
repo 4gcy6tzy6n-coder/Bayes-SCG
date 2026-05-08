@@ -1,0 +1,13 @@
+dataset,shot,noise,seed,method,accuracy,macro_f1,train_time,gpu_memory,noise_precision,noise_recall,noise_auc
+cifar10,10,0.2,42,gce,0.2369,0.2097121683669872,4.273,0,nan,nan,nan
+cifar10,10,0.2,42,sce,0.2123,0.1862000413058858,4.12,0,nan,nan,nan
+cifar10,10,0.2,43,gce,0.2186,0.19611305033165585,4.138,0,nan,nan,nan
+cifar10,10,0.2,43,sce,0.2582,0.2291765293920994,4.177,0,nan,nan,nan
+cifar10,10,0.2,44,gce,0.2518,0.24749414525340524,4.208,0,nan,nan,nan
+cifar10,10,0.2,44,sce,0.2358,0.20985589634917212,4.106,0,nan,nan,nan
+cifar10,20,0.2,42,gce,0.2209,0.1681123007469687,7.676,0,nan,nan,nan
+cifar10,20,0.2,42,sce,0.1685,0.12852199487439972,7.854,0,nan,nan,nan
+cifar10,20,0.2,43,gce,0.2584,0.24630992535366653,7.667,0,nan,nan,nan
+cifar10,20,0.2,43,sce,0.1953,0.15162525663694057,7.723,0,nan,nan,nan
+cifar10,20,0.2,44,gce,0.1948,0.19005715137787718,7.642,0,nan,nan,nan
+cifar10,20,0.2,44,sce,0.1932,0.1263498557031317,7.697,0,nan,nan,nan

@@ -1,0 +1,5 @@
+Action,clean,boundary,noisy,rare,Hard-action weight
+normal,0.0,1.0,3.0,2.0,1.0
+downweight,1.0,0.0,1.0,1.0,0.5
+quarantine,2.0,2.0,0.0,3.0,0.2
+protect,2.0,2.0,3.0,0.0,1.1

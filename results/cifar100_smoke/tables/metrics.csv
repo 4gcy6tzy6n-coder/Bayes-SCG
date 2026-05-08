@@ -1,0 +1,2 @@
+dataset,shot,noise,seed,method,accuracy,macro_f1,train_time,gpu_memory,noise_precision,noise_recall,noise_auc
+cifar100,5,0.2,42,bayes,0.0259,0.009028694262075284,2.283,0,0.23459715639810427,0.99,0.7351625

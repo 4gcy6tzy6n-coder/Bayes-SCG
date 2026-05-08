@@ -1,0 +1,17 @@
+dataset: flowers102
+data_root: ./dataset
+shot: 10
+seed: 42
+num_classes: 102
+model: resnet18
+model_pretrained: true
+epochs: 30
+batch_size: 32
+lr: 0.0001
+weight_decay: 0.0005
+noise_ratio: 0.2
+method: ce
+k: 5
+pretrained_embeddings: true
+num_workers: 2
+output_dir: ./results/flowers102_minimal

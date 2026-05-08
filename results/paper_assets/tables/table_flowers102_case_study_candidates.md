@@ -1,0 +1,14 @@
+| action | sample_id | original_index | image_path | true_label | noisy_label | is_noisy | conflict_score | evidence_loss | evidence_stability | p_clean | p_boundary | p_noisy | p_rare | map_state | weight |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| normal | 14 | 5854 | /Users/yyl/Desktop/workshop/SCG/dataset/jpg/image_05855.jpg | 62 | 62 | 0 | 0.0000 | 0.2343 | 0.8000 | 0.9925 | 0.0041 | 0.0002 | 0.0032 | clean | 0.9985 |
+| normal | 20 | 5859 | /Users/yyl/Desktop/workshop/SCG/dataset/jpg/image_05860.jpg | 62 | 62 | 0 | 0.0000 | 0.0652 | 1.0000 | 0.9925 | 0.0041 | 0.0002 | 0.0032 | clean | 0.9985 |
+| normal | 27 | 5184 | /Users/yyl/Desktop/workshop/SCG/dataset/jpg/image_05185.jpg | 4 | 4 | 0 | 0.0000 | 0.1129 | 1.0000 | 0.9925 | 0.0041 | 0.0002 | 0.0032 | clean | 0.9985 |
+| downweight | 1919 | 563 | /Users/yyl/Desktop/workshop/SCG/dataset/jpg/image_00564.jpg | 87 | 87 | 0 | 0.3915 | 0.4436 | 0.4000 | 0.1866 | 0.6411 | 0.0452 | 0.1272 | boundary | 0.7202 |
+| downweight | 837 | 4753 | /Users/yyl/Desktop/workshop/SCG/dataset/jpg/image_04754.jpg | 54 | 54 | 0 | 0.3926 | 0.3782 | 0.6000 | 0.1865 | 0.6411 | 0.0452 | 0.1272 | boundary | 0.7201 |
+| downweight | 928 | 5684 | /Users/yyl/Desktop/workshop/SCG/dataset/jpg/image_05685.jpg | 41 | 41 | 0 | 0.3928 | 0.4868 | 0.4000 | 0.1865 | 0.6410 | 0.0452 | 0.1272 | boundary | 0.7201 |
+| quarantine | 10 | 4844 | /Users/yyl/Desktop/workshop/SCG/dataset/jpg/image_04845.jpg | 90 | 43 | 1 | 1.0000 | 0.8518 | 0.0000 | 0.0002 | 0.0213 | 0.9748 | 0.0037 | noisy | 0.2120 |
+| quarantine | 19 | 6072 | /Users/yyl/Desktop/workshop/SCG/dataset/jpg/image_06073.jpg | 13 | 57 | 1 | 1.0000 | 0.9708 | 0.0000 | 0.0002 | 0.0213 | 0.9748 | 0.0037 | noisy | 0.2120 |
+| quarantine | 36 | 6801 | /Users/yyl/Desktop/workshop/SCG/dataset/jpg/image_06802.jpg | 20 | 25 | 1 | 1.0000 | 0.6786 | 0.0000 | 0.0002 | 0.0213 | 0.9748 | 0.0037 | noisy | 0.2120 |
+| protect | 1764 | 6623 | /Users/yyl/Desktop/workshop/SCG/dataset/jpg/image_06624.jpg | 2 | 2 | 0 | 0.7795 | 0.4495 | 0.8000 | 0.0469 | 0.1371 | 0.0525 | 0.7635 | rare | 0.9795 |
+| protect | 1514 | 6433 | /Users/yyl/Desktop/workshop/SCG/dataset/jpg/image_06434.jpg | 8 | 8 | 0 | 0.7883 | 0.3371 | 0.8000 | 0.0469 | 0.1371 | 0.0529 | 0.7631 | rare | 0.9791 |
+| protect | 774 | 5953 | /Users/yyl/Desktop/workshop/SCG/dataset/jpg/image_05954.jpg | 67 | 67 | 0 | 0.7921 | 0.3447 | 0.8000 | 0.0469 | 0.1370 | 0.0531 | 0.7630 | rare | 0.9790 |

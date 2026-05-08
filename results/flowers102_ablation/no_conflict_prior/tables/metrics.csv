@@ -1,0 +1,2 @@
+dataset,shot,noise,seed,method,accuracy,macro_f1,train_time,gpu_memory,noise_precision,noise_recall,noise_auc
+flowers102,10,0.2,42,bayes,0.7876077410961132,0.783151041619283,464.299,0,0.7850467289719626,0.8235294117647058,0.9449009996155325
